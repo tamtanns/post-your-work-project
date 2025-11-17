@@ -19,7 +19,7 @@ def get_filters():
         city = input('Try again:\n').lower()
         c += 1
 
-    # get user input for month (all, january, february, ... , june)
+    # get user input for month (all, january, february, ... , june). HINT: Use a while loop to handle invalid inputs
     
     month = input('Please enter the month to analyze (all, january, february, ..., june):\n').lower()
     m = 0
@@ -28,6 +28,8 @@ def get_filters():
         print('Input not correct, please enter a valid month.')
         month = input('Try again:\n').lower()
         m += 1
+    
+    # get user input for day (all, monday, tuesday, wednesday, thursday, friday, saturday, sunday). HINT: Use a while loop to handle invalid inputs
 
     day = input('Please enter the day to analyze (all, monday, tuesday, ..., sunday):\n').lower()
     d = 0
