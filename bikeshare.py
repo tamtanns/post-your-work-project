@@ -142,10 +142,10 @@ def user_stats(df):
 
     row_index = 0
     while row_index < len(df):
-        show_data = input('\nWould you like to see 5 lines of raw data? Enter yes or no.\n')    
+        show_data = input('\nWould you like to see 10 lines of raw data? Enter yes or no.\n')    
         if show_data.lower() == 'yes':
-            print(df.iloc[row_index:row_index + 5])
-            row_index += 5
+            print(df.iloc[row_index:row_index + 10])
+            row_index += 10
         else:
             break
     if row_index >= len(df):
