@@ -14,7 +14,7 @@ def get_filters():
     city = input('Please enter the name of the city to analyze (chicago, new york city, washington):\n').lower()
     c = 0
 
-    while c < 5 and city not in CITY_DATA:
+    while c < 2 and city not in CITY_DATA:
         print('Input not correct, please enter a valid city name')
         city = input('Try again:\n').lower()
         c += 1
@@ -24,7 +24,7 @@ def get_filters():
     month = input('Please enter the month to analyze (all, january, february, ..., june):\n').lower()
     m = 0
     valid_months = ['all', 'january', 'february', 'march', 'april', 'may', 'june']
-    while m < 5 and month not in valid_months:
+    while m < 2 and month not in valid_months:
         print('Input not correct, please enter a valid month.')
         month = input('Try again:\n').lower()
         m += 1
@@ -34,7 +34,7 @@ def get_filters():
     day = input('Please enter the day to analyze (all, monday, tuesday, ..., sunday):\n').lower()
     d = 0
     valid_days = ['all', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday']
-    while d < 5 and day not in valid_days:
+    while d < 2 and day not in valid_days:
         print('Input not correct, please enter a valid day.')
         day = input('Try again:\n').lower()
         d += 1
@@ -144,10 +144,10 @@ def user_stats(df):
 
     row_index = 0
     while row_index < len(df):
-        show_data = input('\nWould you like to see 5 lines of raw data? Enter yes or no.\n')    
+        show_data = input('\nWould you like to see 10 lines of raw data? Enter yes or no.\n')    
         if show_data.lower() == 'yes':
-            print(df.iloc[row_index:row_index + 5])
-            row_index += 5
+            print(df.iloc[row_index:row_index + 10])
+            row_index += 10
         else:
             break
     if row_index >= len(df):
