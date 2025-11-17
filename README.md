@@ -64,6 +64,12 @@ washington.csv
 
 Contributions are welcome. Changes should be made in a separate branch. Pull requests should be clearly described, state the purpose of the change, and contain clean and readable code.
 
+- Create a new branch:
+```
+1   git checkout -b feature-nam
+```
+- Commit your changes and submit a pull request
+
 ## Credits
 
 This project is based on the Udacity course “Python Introduction” The basic structure of the script originates from the associated practice project.
